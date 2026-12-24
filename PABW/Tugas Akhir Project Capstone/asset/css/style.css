@@ -1,0 +1,300 @@
+:root {
+  --sky-blue: #00b4d8;
+  --sky-blue-dark: #0096c7;
+  --sky-blue-soft: #87ceeb;
+  --sky-blue-light: #e0f7ff;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f4fbfd;
+  scroll-behavior: smooth;
+}
+
+section[id],
+header[id] {
+  scroll-margin-top: 80px;
+}
+
+.navbar-ciremai {
+  background-color: var(--sky-blue);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  transition:
+    background-color 0.3s ease,
+    box-shadow 0.3s ease,
+    backdrop-filter 0.3s ease;
+}
+
+.navbar-ciremai.navbar-scrolled {
+  background-color: rgba(0, 180, 216, 0.82);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 24px rgba(2, 48, 71, 0.18);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.navbar-ciremai .navbar-brand {
+  color: #ffffff !important;
+  font-weight: 500;
+}
+
+.navbar-ciremai .nav-link {
+  position: relative;
+  color: #ffffff !important;
+  font-weight: 500;
+  padding: 0.5rem 0.9rem;
+  border-radius: 8px;
+  transition:
+    color 0.25s ease,
+    background-color 0.25s ease,
+    transform 0.2s ease;
+}
+
+.navbar-ciremai .nav-link i {
+  transition: transform 0.25s ease;
+}
+
+.navbar-ciremai .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0.9rem;
+  right: 0.9rem;
+  bottom: 0.3rem;
+  height: 2px;
+  background-color: #ffffff;
+  border-radius: 2px;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.25s ease;
+}
+
+.navbar-ciremai .nav-link:hover,
+.navbar-ciremai .nav-link.active {
+  color: #023047 !important;
+  background-color: rgba(255, 255, 255, 0.35);
+  transform: translateY(-2px);
+}
+
+.navbar-ciremai .nav-link:hover::after,
+.navbar-ciremai .nav-link.active::after {
+  transform: scaleX(1);
+}
+
+.navbar-ciremai .nav-link:hover i {
+  transform: translateY(-2px) scale(1.15);
+}
+
+.navbar-ciremai .nav-link.active {
+  font-weight: 600;
+}
+
+.hero-section {
+  position: relative;
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  overflow: hidden;
+  background:
+    linear-gradient(rgba(2, 48, 71, 0.55), rgba(2, 48, 71, 0.55)),
+    url("../foto/foto-saya.jpg") center/cover no-repeat;
+}
+
+.hero-badge {
+  background-color: var(--sky-blue);
+  letter-spacing: 1px;
+}
+
+.btn-ciremai {
+  background-color: var(--sky-blue);
+  border-color: var(--sky-blue);
+  color: #fff;
+  font-weight: 600;
+}
+
+.btn-ciremai:hover {
+  background-color: var(--sky-blue-dark);
+  border-color: var(--sky-blue-dark);
+  color: #fff;
+}
+
+.text-ciremai {
+  color: var(--sky-blue-dark) !important;
+}
+
+.bg-ciremai-light {
+  background-color: var(--sky-blue-light);
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  margin: 12px auto 0;
+  background-color: var(--sky-blue);
+  border-radius: 2px;
+}
+
+.card-paket {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+  border: none;
+}
+
+.card-paket:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0, 180, 216, 0.28) !important;
+}
+
+.card-paket img {
+  height: 210px;
+  object-fit: cover;
+}
+
+.form-section-title {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--sky-blue-dark);
+}
+
+.layanan-card {
+  border: 1px solid #dbe7ec;
+  border-radius: 12px;
+  padding: 0.75rem;
+  height: 100%;
+  cursor: pointer;
+  transition:
+    border-color 0.2s,
+    background-color 0.2s;
+}
+
+.layanan-card:hover {
+  border-color: var(--sky-blue);
+  background-color: var(--sky-blue-light);
+}
+
+.layanan-card:has(input:checked) {
+  border-color: var(--sky-blue);
+  background-color: var(--sky-blue-light);
+}
+
+.summary-card {
+  position: sticky;
+  top: 90px;
+}
+
+.search-wrap {
+  max-width: 320px;
+}
+
+.search-wrap .input-group-text {
+  background-color: #fff;
+  color: var(--sky-blue-dark);
+  border-right: 0;
+}
+
+.search-wrap .form-control {
+  border-left: 0;
+}
+
+.search-wrap .form-control:focus {
+  box-shadow: none;
+  border-color: #ced4da;
+}
+
+.search-wrap:focus-within .input-group-text,
+.search-wrap:focus-within .form-control {
+  border-color: var(--sky-blue);
+}
+
+footer.footer-ciremai {
+  background-color: #023047;
+  color: #cfe9f1;
+}
+
+.back-to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 46px;
+  height: 46px;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--sky-blue);
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease,
+    visibility 0.25s ease,
+    background-color 0.2s ease;
+  z-index: 1050;
+}
+
+.back-to-top:hover {
+  background-color: var(--sky-blue-dark);
+}
+
+.back-to-top.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+@media (max-width: 767.98px) {
+  .hero-section {
+    min-height: 72vh;
+  }
+  .search-wrap {
+    max-width: 100%;
+  }
+}
+/* Tambahan untuk halaman dinamis (PHP + MySQL) */
+.form-control:focus,
+.form-select:focus {
+  border-color: rgba(0, 180, 216, 0.6);
+  box-shadow: 0 0 0 0.2rem rgba(0, 180, 216, 0.15);
+}
+
+#daftar-pesanan .table th {
+  white-space: nowrap;
+  font-size: 0.85rem;
+  vertical-align: middle;
+}
+
+#daftar-pesanan .table td {
+  font-size: 0.9rem;
+  vertical-align: middle;
+}
+
+#noSearchResult {
+  background: #fff;
+  border-top: 1px solid #eef3f6;
+  border-radius: 0 0 1rem 1rem;
+}
+
+.btn-hapus i,
+.btn .fa-pen-to-square,
+.btn .fa-floppy-disk,
+.btn .fa-calculator {
+  pointer-events: none;
+}
+
+.alert-info {
+  background-color: #eafaff;
+  border-color: #bfefff;
+  color: #055a72;
+}
